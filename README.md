@@ -4,8 +4,8 @@
 
 Explore the data analyst job market through five PostgreSQL queries covering high-paying roles, skills requested by employers, skill-related salaries, and skills that combine demand with reported pay.
 
-**SQL project folder:** [sql_projects](./)  
-**Individual SQL files:** [01 Top-Paying Jobs](./01_top_paying_jobs.sql) · [02 Skills for Top-Paying Jobs](./02_top_paying_job_skills.sql) · [03 Most-Demanded Skills](./03_top_demanded_skills.sql) · [04 Top-Paying Skills](./04_top_paying_skills.sql) · [05 Optimal Skills](./05_optimal_skills.sql)
+**SQL project folder:** [sql_projects](./sql_projects)  
+**Individual SQL files:** [01 Top-Paying Jobs](./sql_projects/01_top_paying_jobs.sql) · [02 Skills for Top-Paying Jobs](./sql_projects/02_top_paying_job_skills.sql) · [03 Most-Demanded Skills](./sql_projects/03_top_demanded_skills.sql) · [04 Top-Paying Skills](./sql_projects/04_top_paying_skills.sql) · [05 Optimal Skills](./sql_projects/05_optimal_skills.sql)
 
 ## Background
 
